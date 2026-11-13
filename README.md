@@ -10,7 +10,7 @@ source .venv/bin/activate
 ## add libraries
 uv add pygame==2.6.1
 
-## test 
+## test
 uv run -m pygame
 
 ## run
