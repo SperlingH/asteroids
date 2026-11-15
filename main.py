@@ -18,7 +18,7 @@ def main():
     updatable = pygame.sprite.Group()
     drawable = pygame.sprite.Group()
     Player.containers = (updatable, drawable)
-    player = Player(x,y,PLAYER_RADIUS)
+    _ = Player(x,y,PLAYER_RADIUS)
 
     while True:
         log_state()
