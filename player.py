@@ -5,8 +5,8 @@ from constants import PLAYER_RADIUS, LINE_WIDTH, PLAYER_SHOOT_SPEED, PLAYER_TURN
 from shot import Shot
 
 class Player(CircleShape):
-    def __init__(self, x:float, y:float, radius:float):
-        super().__init__(x, y, radius)
+    def __init__(self, x:float, y:float):
+        super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 0.0
         self.shoot_timer = 0
 
